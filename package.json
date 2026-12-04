@@ -1,0 +1,9 @@
+{
+  "name": "repomind",
+  "private": true,
+  "workspaces": ["frontend", "shared/components"],
+  "scripts": {
+    "dev": "npm run dev --workspace @ai-engineering-lab/repomind-web",
+    "build": "npm run build --workspace @ai-engineering-lab/repomind-web"
+  }
+}

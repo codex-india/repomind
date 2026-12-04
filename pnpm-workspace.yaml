@@ -1,0 +1,5 @@
+packages:
+  - "frontend"
+  - "shared/components"
+allowBuilds:
+  esbuild: true
