@@ -34,6 +34,8 @@ npm run dev
 
 Open http://localhost:5173. API documentation is at http://localhost:8000/docs. The API uses a local SQLite file by default. No AI key is needed for the deterministic features.
 
+To run multiple standalone apps side by side, set `API_PROXY_TARGET` in `frontend/.env.local` to that app's backend URL. It defaults to `http://localhost:8000`.
+
 ## Configuration
 
 Copy `.env.example` to `.env`. `GITHUB_TOKEN` is optional and can raise GitHub API limits. `LLM_API_KEY`, `LLM_BASE_URL`, `LLM_MODEL`, and `LLM_EMBEDDING_MODEL` are optional. RepoMind currently supports public repositories only and does not clone or execute their code.
